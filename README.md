@@ -1,0 +1,25 @@
+# skills
+
+Self-authored agent skills, standalone by design: nothing here depends on the
+repo it is edited in. Skills tied to a specific repo live in that repo instead
+(e.g. `research-note` lives in `~/src/research`).
+
+## Layout
+
+- `skills/<name>/SKILL.md` — one skill per directory (agentskills.io format;
+  this layout is discoverable by `npx skills add <git-url>`)
+- `skills/<name>/scripts/` — optional bundled scripts
+- `scripts/install.sh` — symlink every `skills/*/` into `~/.agents/skills/`
+  (the cross-agent store OpenCode reads natively)
+
+## Install
+
+```sh
+./scripts/install.sh
+```
+
+## Skills
+
+- **session-forensics** — audit OpenCode session history from
+  `~/.local/share/opencode/opencode.db`: per-skill/per-tool invocation counts,
+  errored calls, usage evidence for keep/remove decisions.
