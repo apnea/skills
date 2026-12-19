@@ -23,7 +23,15 @@ pad with generic advice the target agent already has.
 
 ## 1. Extract from the session
 
-Re-read the relevant portion of the conversation and collect:
+Scope first: a skill captures ONE coherent unit of work — the operation just
+completed, or a small logical group of operations that belong together —
+not the whole session. Default to the most recent completed operation.
+Earlier parts of the session are material only when they feed that slice
+(a correction, a discovered fact); unrelated work is left out. If the
+session contains several plausible slices or the boundary is unclear, ask
+the user which one to capture before writing anything.
+
+Then re-read just that slice and collect:
 
 - **Steps that worked** — the sequence that led to success. Include false
   starts only when they are likely mistakes worth warning against.
