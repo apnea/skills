@@ -15,7 +15,8 @@ pad with generic advice the target agent already has.
 
 ## Workflow
 
-- [ ] 1. Extract the expertise from this session
+- [ ] 1. Scope and extract: pick the slice (default: the last coherent
+      operation), then extract the expertise from it
 - [ ] 2. Confirm name, home, and boundary with the user
 - [ ] 3. Write `SKILL.md` (and optional `scripts/` / `references/`)
 - [ ] 4. Validate, fix, re-validate
