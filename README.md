@@ -23,3 +23,6 @@ repo it is edited in. Skills tied to a specific repo live in that repo instead
 - **session-forensics** — audit OpenCode session history from
   `~/.local/share/opencode/opencode.db`: per-skill/per-tool invocation counts,
   errored calls, usage evidence for keep/remove decisions.
+- **skill-writer** — capture a workflow, correction, or discovery from the
+  current agent session as a validated, globally installed agent skill
+  (agentskills.io format).
