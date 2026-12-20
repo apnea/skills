@@ -26,3 +26,6 @@ repo it is edited in. Skills tied to a specific repo live in that repo instead
 - **skill-writer** — capture a workflow, correction, or discovery from the
   current agent session as a validated, globally installed agent skill
   (agentskills.io format).
+- **setup-repo-research** — scaffold a research project alongside code
+  (`sources/`, `knowledge_base/`, `scripts/`, `notes/`), cataloged in
+  `sources/README.md` and registered in `codebase-index.json`.
