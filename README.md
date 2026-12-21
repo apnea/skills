@@ -20,6 +20,9 @@ repo it is edited in. Skills tied to a specific repo live in that repo instead
 
 ## Skills
 
+- **cc-report** — per-function cyclomatic complexity report for any source
+  file (lizard via uv), with Uncle Bob's decision-point rules, verdict
+  bands, and CRAP interpretation.
 - **session-forensics** — audit OpenCode session history from
   `~/.local/share/opencode/opencode.db`: per-skill/per-tool invocation counts,
   errored calls, usage evidence for keep/remove decisions.
