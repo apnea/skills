@@ -32,3 +32,6 @@ repo it is edited in. Skills tied to a specific repo live in that repo instead
 - **setup-repo-research** — scaffold a research project alongside code
   (`sources/`, `knowledge_base/`, `scripts/`, `notes/`), cataloged in
   `sources/README.md` and registered in `codebase-index.json`.
+- **search-intent** — ambiguity gate before web research: classify the
+  task's specificity; when vague, run one exploratory query, grill 1-3
+  questions seeded with its results, then dispatch an anchor-rich brief.
