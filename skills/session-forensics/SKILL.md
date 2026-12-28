@@ -22,6 +22,22 @@ Always open it read-only: `sqlite3 -readonly`.
 - MCP tool calls appear in the same table with namespaced names
   (`server_tool`); a GROUP BY over `$.name` shows everything at once.
 
+## Transcript export (verified 2026-12-28)
+
+Full transcript as JSON, no SQL needed:
+
+```sh
+opencode session export <ses_id> [--sanitize]
+```
+
+- Works from any cwd (session lookup is global, not project-scoped);
+  `--sanitize` redacts transcript and file data.
+- Shape: `info` (session metadata) + `messages[]`.
+  User text is at `messages[].text` with the role in `messages[].type`
+  (`user` / `assistant`), **not** a `role` field. Assistant text blocks are at
+  `messages[].content[]`, keeping entries where `.type == 'text'`; tool-call
+  parts live in the same array with other `type` values.
+
 ## Queries (verified 2026-12-18)
 
 Per-skill invocation counts and last use:
